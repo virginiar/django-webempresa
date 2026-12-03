@@ -41,3 +41,8 @@ if settings.DEBUG:
             settings.MEDIA_URL, 
             document_root=settings.MEDIA_ROOT
             )
+
+# Custom titles for admin
+admin.site.site_header = "La Caffetiera"
+admin.site.index_title = "Panel de administración"
+admin.site.site_title = "La Caffetiera"
